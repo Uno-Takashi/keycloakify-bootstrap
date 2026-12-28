@@ -1,4 +1,4 @@
-import type { CodeBlockProps, HeadingProps, LinkProps, TextProps } from "../ui-contract";
+import type { CodeBlockProps, HeadingProps, LinkProps, TextProps } from "../../src/login/ui-contract";
 import { cx } from "./classes";
 
 /** The page is a small card: its headings take the sizes of Bootstrap's fourth to sixth level. */

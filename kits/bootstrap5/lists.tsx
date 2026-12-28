@@ -1,5 +1,5 @@
 import { Fragment } from "react";
-import type { DescriptionListProps, ItemListProps } from "../ui-contract";
+import type { DescriptionListProps, ItemListProps } from "../../src/login/ui-contract";
 import { cx } from "./classes";
 
 /**

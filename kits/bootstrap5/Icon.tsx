@@ -23,7 +23,7 @@ import shield from "bootstrap-icons/icons/shield-check.svg?raw";
 import sun from "bootstrap-icons/icons/sun.svg?raw";
 import error from "bootstrap-icons/icons/x-circle-fill.svg?raw";
 import close from "bootstrap-icons/icons/x-lg.svg?raw";
-import type { IconName, IconProps, Tone } from "../ui-contract";
+import type { IconName, IconProps, Tone } from "../../src/login/ui-contract";
 
 type Glyph = { className: string; shapes: string };
 

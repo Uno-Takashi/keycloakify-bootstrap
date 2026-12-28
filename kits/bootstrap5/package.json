@@ -1,0 +1,12 @@
+{
+    "name": "bootstrap5",
+    "private": true,
+    "description": "Bootstrap 5",
+    "license": "MIT",
+    "type": "module",
+    "dependencies": {
+        "bootstrap": "^5.3.9",
+        "bootstrap-icons": "^1.13.2",
+        "react": "catalog:"
+    }
+}

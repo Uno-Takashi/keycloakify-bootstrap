@@ -49,4 +49,4 @@ See [docs/development.md](../../docs/development.md). Contracts: [page-porting.m
   kit and the tests stay.
 - Bootstrap's two stylesheets (left-to-right and right-to-left) travel in the JavaScript: about 62 kB (gzip) of
   the 177 kB the page loads before it is drawn. Only one of the two is used.
-- Bootstrap 6 will rename classes and variables; only `src/login/ui/` would change.
+- Bootstrap 6 will rename classes and variables; only `kits/` would change.

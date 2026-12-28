@@ -1,4 +1,4 @@
-import type { AlertProps, SpinnerProps, Tone } from "../ui-contract";
+import type { AlertProps, SpinnerProps, Tone } from "../../src/login/ui-contract";
 import { ToneIcon } from "./Icon";
 
 const alertClasses: Record<Tone, string> = {

@@ -1,6 +1,6 @@
 /**
  * What only the Bootstrap kit does. The tests every kit must pass are in
- * `ui-contract.test.tsx`; this file is the one test file that belongs to `src/login/ui/`.
+ * `ui-contract.test.tsx`; this file is the one test file that belongs to this folder.
  */
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -8,11 +8,11 @@ import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, test, vi } from "vitest";
 import { readThemeSettings } from "../../src/login/settings";
-import { Field, Icon, LocaleMenu, Radio, Select, ThemeRoot } from "../../src/login/ui";
-import { buttonVariables, contrastRatio, parseHex, themeCss } from "../../src/login/ui/theme";
+import { Field, Icon, LocaleMenu, Radio, Select, ThemeRoot } from "./index";
+import { buttonVariables, contrastRatio, parseHex, themeCss } from "./theme";
 
 const bootstrapCss = readFileSync(
-    join(import.meta.dirname, "../../node_modules/bootstrap/dist/css/bootstrap.css"),
+    join(import.meta.dirname, "node_modules/bootstrap/dist/css/bootstrap.css"),
     "utf8"
 );
 

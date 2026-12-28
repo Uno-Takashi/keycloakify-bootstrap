@@ -1,7 +1,7 @@
 import bootstrap from "bootstrap/dist/css/bootstrap.min.css?inline";
 import bootstrapRtl from "bootstrap/dist/css/bootstrap.rtl.min.css?inline";
 import { useInsertionEffect, useLayoutEffect, useMemo } from "react";
-import type { ThemeRootProps } from "../ui-contract";
+import type { ThemeRootProps } from "../../src/login/ui-contract";
 import { themeCss } from "./theme";
 
 /**
