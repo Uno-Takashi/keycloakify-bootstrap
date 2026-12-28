@@ -1,0 +1,113 @@
+/*
+ * The layout of the page around the card, and the few gaps Bootstrap leaves.
+ * Everything inside the card is Bootstrap's classes; colours are its variables.
+ */
+.kc-shell {
+    display: flex;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+.kc-shell__main {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.kc-shell__toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.25rem;
+    min-height: 2.5rem;
+    padding: 0.75rem 1rem 0;
+}
+
+.kc-shell__content {
+    width: 100%;
+    max-width: 472px;
+    margin: auto;
+    padding: 1.5rem 1rem 4rem;
+}
+
+.kc-shell__brand {
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.kc-shell__brand img {
+    max-width: 100%;
+    max-height: 64px;
+    vertical-align: middle;
+}
+
+.kc-shell__side {
+    display: none;
+    flex: 1 1 0;
+    background-position: center;
+    background-size: cover;
+}
+
+/* Bootstrap's `lg` breakpoint. */
+@media (min-width: 992px) {
+    .kc-shell[data-layout="split"] .kc-shell__side {
+        display: block;
+    }
+}
+
+@media print {
+    .kc-shell__toolbar,
+    .kc-shell__side {
+        display: none;
+    }
+}
+
+/*
+ * Gaps.
+ */
+
+/* Bootstrap hides `[hidden]` with `!important`. Keycloak's passkey script shows a hidden form
+   with `style.display = "block"`, which that rule would otherwise overrule. */
+[hidden][style*="display: block"] {
+    display: block !important;
+}
+
+/* Bootstrap Icons: the alignment its documentation recommends for an icon in a line of text. */
+.bi {
+    flex: none;
+    vertical-align: -0.125em;
+}
+
+/* An arrow that points forward points left where the text runs from right to left. */
+[dir="rtl"] .kc-mirror-rtl {
+    transform: scaleX(-1);
+}
+
+/* The red of `invalid-feedback`, for the star of a required field and for an error that is
+   not under a control. `text-danger` is too dark a red on the dark scheme. */
+.kc-danger {
+    color: var(--bs-form-invalid-color);
+}
+
+/* Messages from Keycloak bring their own links: what `alert-link` does, without the class. */
+.alert a {
+    font-weight: 700;
+    color: var(--bs-alert-link-color);
+}
+
+/* A realm can offer some thirty languages. */
+.kc-locale-menu {
+    max-height: min(60vh, 24rem);
+    overflow-y: auto;
+}
+
+/* A secret key or a device code is one long word: it wraps instead of scrolling sideways. */
+.kc-code {
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
