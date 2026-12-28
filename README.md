@@ -24,12 +24,13 @@ Keycloak's default theme is loaded, and none of Bootstrap's JavaScript. Works in
 
 ## Use it
 
-1. Download the jar for your Keycloak from the [latest release](https://github.com/Uno-Takashi/keycloakify-bootstrap/releases/latest):
+1. Download the jar for your version of Keycloak from the
+   [latest release](https://github.com/Uno-Takashi/keycloakify-bootstrap/releases/latest):
 
-    | Keycloak | File                                                                                                                                                                             |
-    | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-    | 26       | [keycloakify-bootstrap-for-keycloak-26.jar](https://github.com/Uno-Takashi/keycloakify-bootstrap/releases/latest/download/keycloakify-bootstrap-for-keycloak-26.jar)             |
-    | 22 to 25 | [keycloakify-bootstrap-for-keycloak-22-to-25.jar](https://github.com/Uno-Takashi/keycloakify-bootstrap/releases/latest/download/keycloakify-bootstrap-for-keycloak-22-to-25.jar) |
+    | Bootstrap | Keycloak | File                                                                                                                                                                               |
+    | --------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+    | 5         | 26       | [keycloakify-bootstrap5-for-keycloak-26.jar](https://github.com/Uno-Takashi/keycloakify-bootstrap/releases/latest/download/keycloakify-bootstrap5-for-keycloak-26.jar)             |
+    | 5         | 22 to 25 | [keycloakify-bootstrap5-for-keycloak-22-to-25.jar](https://github.com/Uno-Takashi/keycloakify-bootstrap/releases/latest/download/keycloakify-bootstrap5-for-keycloak-22-to-25.jar) |
 
 2. Copy it into `/opt/keycloak/providers/` and restart Keycloak.
 3. In the admin console: _Realm settings → Themes → Login theme → `bootstrap`_.
