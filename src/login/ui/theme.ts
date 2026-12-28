@@ -1,5 +1,6 @@
 /**
- * The administrator's primary colour and radius, written as Bootstrap's CSS variables.
+ * The administrator's primary colour and radius, written as Bootstrap's CSS variables, and as
+ * rules in the few places where Bootstrap's stylesheet holds its blue as a value.
  *
  * Bootstrap derives the colours of a button, of links and of focus rings from `$primary` when
  * its Sass is compiled. The theme uses the compiled stylesheet, so the same derivation
