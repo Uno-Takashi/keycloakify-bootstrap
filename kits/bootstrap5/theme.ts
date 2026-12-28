@@ -7,7 +7,7 @@
  * (`scss/mixins/_buttons.scss`, `scss/_variables.scss`, `scss/_variables-dark.scss`) is done
  * here, at run time.
  */
-import type { ThemeSettings } from "../ui-contract";
+import type { ThemeSettings } from "../../src/login/ui-contract";
 
 type Rgb = readonly [red: number, green: number, blue: number];
 
